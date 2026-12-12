@@ -312,7 +312,13 @@ pub async fn rebuild_checked_out(
 /// Local image ID (content digest) for a pulled image tag.
 pub async fn image_id(image: &str) -> Result<Option<String>, SandboxError> {
     let docker = Docker::connect_with_local_defaults()?;
-    Ok(docker.inspect_image(image).await?.id)
+    Ok(docker
+        .inspect_image(
+            image,
+            None::<bollard::query_parameters::InspectImageOptions>,
+        )
+        .await?
+        .id)
 }
 
 /// Run one container job. The container is removed on every exit path, including timeouts.
