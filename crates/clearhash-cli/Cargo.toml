@@ -31,7 +31,6 @@ clearhash-sandbox = { workspace = true }
 tokio = { workspace = true }
 clap = { version = "4", features = ["derive"] }
 console = "0.16"
-indicatif = "0.18"
 anyhow = { workspace = true }
 tempfile = { workspace = true }
 tracing = { workspace = true }

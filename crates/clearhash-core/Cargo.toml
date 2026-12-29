@@ -10,9 +10,7 @@ description = "Shared types for the ClearHash supply-chain verifier."
 
 [dependencies]
 serde = { workspace = true }
-serde_with = { workspace = true }
 thiserror = { workspace = true }
 hex = { workspace = true }
 sha2 = { workspace = true }
 chrono = { workspace = true }
-url = { workspace = true }
