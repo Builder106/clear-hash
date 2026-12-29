@@ -14,8 +14,6 @@ async-trait = { workspace = true }
 serde = { workspace = true }
 serde_json = { workspace = true }
 url = { workspace = true }
-flate2 = { workspace = true }
-tar = { workspace = true }
 walkdir = { workspace = true }
 sha2 = { workspace = true }
 hex = { workspace = true }
