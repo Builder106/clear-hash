@@ -27,7 +27,7 @@ description = "Vercel serverless function binary that wraps the clearhash-web Ax
 [dependencies]
 clearhash-web = { path = "crates/clearhash-web" }
 vercel_runtime = { version = "2", features = ["axum"] }
-tokio = { workspace = true }
+tokio = { version = "1.52", features = ["full"] }
 tower = "0.5"
 axum = { version = "0.8", default-features = false, features = ["http1", "tokio", "json", "query"] }
 
